@@ -3,4 +3,4 @@ De Wiki van Github is gebruikt om alle bestanden bij elkaar te hebben. Hierdoor 
 
 Ik wens je veel plezier met het bekijken van de website en het lezen van het verslag.
 
-De website waar de code op is gepubliceerd is: `https://atlaswebsite.joranvanduin.nl/index.html`.
+De website waar de code op is gepubliceerd is: https://atlaswebsite.joranvanduin.nl/index.html.
